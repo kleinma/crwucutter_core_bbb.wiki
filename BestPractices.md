@@ -39,7 +39,7 @@ for (int i = 0; i < (int)v.size(); ++i)
 
 You could also use iterators in this case.
 
-See the (Google Style Guide section on Integer Types)[http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml?showone=Integer_Types#Integer_Types]
+See the [Google Style Guide section on Integer Types](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml?showone=Integer_Types#Integer_Types)
 
 ```
 using namespace std;
