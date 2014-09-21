@@ -93,15 +93,10 @@ Don't copy paste whole files or large chunks of code around!
 - If you are copy-pasting because you're making a different version of something and you need both the new and old ones, you should factor the common functionality using one of the reuse mechanisms provided by the relevant language. C++, Python, launch files, whatever it is, odds are there are reuse mechanisms available that are a superior alternative.
 
 - If you are copy-pasting because you want to change some parameters, and you want to commit versions with several parameter settings, you should consider ros parameters, which can be set from the command line or launch files; or configuration files with yaml-cpp.
-
 - If you are copy-pasting code from another package, you should either reference it directly, or talk to the owner of the package about your common needs and make a library package your packages can both depend on.
-
 - If you are copy-pasting the same code on several lines changing just one value, consider whether you can use a loop instead.
-
 - If you are copy-pasting the same code within a file, consider whether you can use a function instead.
-
 - If you are copy-pasting code between branches, you should be merging between the branches instead.
-
 - If you are still think you need to copy-paste code or files after all these warnings, ask Chris or Devin.
 
 ### Good C++ Articles
