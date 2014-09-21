@@ -1,7 +1,5 @@
 This team page is intended to help you contact someone, for instance if you need to ask a question about a change they've made and you don't know their email. If you need to contact many people in the team, consider using [slack](https://cwrucutter.slack.com), the mailing list: <mower-discuss@case.edu>, or if appropriate the github issue tracker and wiki.
 
-In the future it would be nice to expand this page to have photos for everyone, some info on people's background, and current role and responsibilities in the team so people know who to ask if they have a question about a certain aspect of the project or code.
-
 # CWRU Cutter Team
 ## Professors
 - Roger Quinn <rdq@case.edu>
