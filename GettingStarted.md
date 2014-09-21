@@ -20,7 +20,7 @@ If you've never used C\+\+ before you should learn it. The majority of our code 
 
 Additionally the lab contains books which you may find useful. We should also establish our team C\+\+ gurus for further help. Let us know if you think this might be you!
 
-If you just want to start writing some C++ make sure you checkout the [style guide](../code_style), [best practices](../BestPractices), and [common errors](../CommonErrors) pages.
+If you just want to start writing some C++ make sure you checkout the [style guide](code_style), [best practices](BestPractices), and [common errors](CommonErrors) pages.
 
 # Python
 
