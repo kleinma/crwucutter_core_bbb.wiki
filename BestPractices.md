@@ -87,9 +87,7 @@ priv_nh.getParam("rate_hz", rate_hz);
 ### General Development
 
 Don't copy paste whole files or large chunks of code around!
-
 - If you are copy-pasting because you're making a new version of something, the old version will still be around in the Git history if someone needs to refer to it.
-
 - If you are copy-pasting because you're making a different version of something and you need both the new and old ones, you should factor the common functionality using one of the reuse mechanisms provided by the relevant language. C++, Python, launch files, whatever it is, odds are there are reuse mechanisms available that are a superior alternative.
 
 - If you are copy-pasting because you want to change some parameters, and you want to commit versions with several parameter settings, you should consider ros parameters, which can be set from the command line or launch files; or configuration files with yaml-cpp.
