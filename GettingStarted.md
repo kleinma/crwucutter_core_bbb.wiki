@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the team. There are probably a bunch of questions you have, but hopefully this wiki will answer most of them. If you ever get confused or lost and the wiki doesn't help feel free to contact another member on the team listed on the [Team Member's Page](../Team/Home).
+Welcome to the team. There are probably a bunch of questions you have, but hopefully this wiki will answer most of them. If you ever get confused or lost and the wiki doesn't help feel free to contact another member on the team listed on the [Team Member's Page](Team).
 
 # Installation
 
