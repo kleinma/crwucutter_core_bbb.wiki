@@ -1,4 +1,4 @@
-This team page is intended to help you contact someone, for instance if you need to ask a question about a change they've made and you don't know their email. If you need to contact many people in the team, consider using [slack](https://cwrucutter.slack.com), the mailing list: <mower-discuss@case.edu>, or if appropriate the github issue tracker and wiki.
+This team page is intended to help you contact someone, for instance if you need to ask a question about a change they've made and you don't know their email. If you need to contact many people in the team, consider using [slack](https://cwrucutter.slack.com) or the the mailing list: <mower-discuss@case.edu>.
 
 # CWRU Cutter Team
 ## Professors
