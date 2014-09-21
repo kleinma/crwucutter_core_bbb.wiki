@@ -16,7 +16,7 @@ First, note that while the C++ advice here and in the style guides applies to ou
 
 Coding Standards - we have them and we have them for a reason! They are on the Bitbucket Wiki under 'Coding Standards'. We follow the ROS and Google C++ style guides. Many of the things mentioned here are in the style guides.
 
-Tabs - don't use tab characters. Indents are 2 spaces. You should configure your editor of choice to enforce this for you. If you don't know how, ask Chris or Devin.
+Tabs - don't use tab characters. Indents are 2 spaces. You should configure your editor of choice to enforce this for you. If you don't know how, ask someone.
 
 ```
 volatile
