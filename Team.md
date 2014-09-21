@@ -6,8 +6,10 @@ In the future it would be nice to expand this page to have photos for everyone, 
 ## Professors
 - Roger Quinn <rdq@case.edu>
 - Frank Merat <flm@case.edu>
+
 ## MTD Advisor
 - Charles Hart <cchart@gmail.com>
+
 ## Team Members
 - Buck	Baskin	<wcb38@case.edu>
 - Luc	Bettaieb	<lab149@case.edu>
