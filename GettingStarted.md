@@ -1,0 +1,33 @@
+# Welcome
+
+Welcome to the team. There are probably a bunch of questions you have, but hopefully this wiki will answer most of them. If you ever get confused or lost and the wiki doesn't help feel free to contact another member on the team listed on the [Team Member's Page](../Team/Home).
+
+# Installation
+
+To do any development you must have a BeagleBone Black running Ubuntu 13.04. If you are using a lab BealgleBone Black, you should create your own installation on a microSD card. Contact the [beaglebone Slack channel](https://cwrucutter.slack.com/messages/beaglebone/) and we will get you one. Some development can be done using a personal computer outside of the lab. For this you must set up your own environment.
+
+See the [Installation page](../Installation) to see how you can set up a BeagleBone Black for work with the team code and tools.
+
+# Git
+
+Git is a type of Distributed Version Control System. If you don't know what that means don't worry. Just remember that Git is the tool that helps us manage all of our source code and files even when multiple people all over the world are working on them simultaneously.
+
+It is extremely important that you get used to working with Git. You *CANNOT* contribute anything to the team until you are comfortable enough with Git to: commit files, merge branches, update from the team repository, and submit pull requests. If any of these things seem unfamiliar to you then checkout the [Git Tutorials page](../Git/Home)
+
+# C++
+
+If you've never used C\+\+ before you should learn it. The majority of our code is written in C\+\+. There are plenty of resources online. A good set of tutorials is located [here](http://www.cplusplus.com/doc/tutorial/). That site also acts as an excellent reference for the standard C/C++ libraries.
+
+Additionally the lab contains books which you may find useful. We should also establish our team C\+\+ gurus for further help. Let us know if you think this might be you!
+
+If you just want to start writing some C++ make sure you checkout the [style guide](../code_style), [best practices](../BestPractices), and [common errors](../CommonErrors) pages.
+
+# Python
+
+There are also some files written in Python. You can learn python by following the [official python tutorials](http://docs.python.org/2/tutorial/).
+
+# ROS
+
+Our entire system is built using the Robot Operating System (ROS) libraries. For the most part you should focus on the C++ information, but some ROS nodes are also written in Python.
+
+You can start learning ROS via the [roswiki beginner tutorials](http://wiki.ros.org/ROS/StartGuide).
