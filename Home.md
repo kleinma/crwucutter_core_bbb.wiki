@@ -61,6 +61,7 @@ This section contains links to pages dealing with libraries that are in use in t
 - [Eigen Library](Eigen/Home)
 - [PSMoveAPI](PSMoveAPI/Home)
 - [yaml-cpp](yamlcpp/Home)
+
 A note on showing images with OpenCV: http://stackoverflow.com/questions/5217519/opencv-cvwaitkey
 
 # Package Information Pages
