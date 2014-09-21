@@ -14,6 +14,8 @@ In the future it would be nice to expand this page to have photos for everyone, 
 
 - Charles Hart <cchart@gmail.com>
 
+## Team Members
+
 - Buck	Baskin	<wcb38@case.edu>
 - Luc	Bettaieb	<lab149@case.edu>
 - Will	Bush	<wsb35@case.edu>
