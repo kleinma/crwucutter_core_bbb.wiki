@@ -40,4 +40,76 @@ This process is an alternative to the previous two. With these instructions, ins
 
 ##Install ROS Indigo##
 
-1. 
+###1. Set your Local###
+Boost and some of the ROS tools require that the system local be set. You can set it with:
+```
+sudo update-locale LANG=C LANGUAGE=C LC_ALL=C LC_MESSAGES=POSIX
+```
+
+###2. Setup your sources.list###
+Setup your computer to accept software from the ARM mirror on packages.ros.org.
+```
+sudo sh -c 'echo "deb http://packages.namniart.com/repos/ros trusty main" > /etc/apt/sources.list.d/ros-latest.list'
+```
+
+###3. Set up your keys###
+```
+wget http://packages.namniart.com/repos/namniart.key -O - | sudo apt-key add -
+```
+
+###4. Installation###
+First, make sure your Debian package index is up-to-date:
+```
+sudo apt-get update
+```
+There are many different libraries and tools in ROS. Most of the default configurations do not yet compile fully on ARM. You can also install ROS packages individually.
+
+**ROS-Base: (Bare Bones)** ROS package, build, and communication libraries. No GUI tools.
+```
+sudo apt-get install ros-hydro-ros-base
+
+```
+**Individual Package:** You can install a specific ROS package (replace underscores with dashes of the package name):
+```
+sudo apt-get install ros-hydro-PACKAGE
+```
+To find available packages, use:
+```
+apt-cache search ros-indigo
+```
+
+###5. Initialize rosdep###
+Before you can use ROS, you will need to install and initialize rosdep. rosdep enables you to easily install system dependencies for source you want to compile and is required to run some core components in ROS.
+```
+sudo apt-get install python-rosdep
+sudo rosdep init
+rosdep update
+```
+
+###6. Environment setup###
+It's convenient if the ROS environment variables are automatically added to your bash session every time a new shell is launched:
+```
+echo "source /opt/ros/hydro/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+
+###7. Getting rosinstall###
+[rosinstall](http://wiki.ros.org/rosinstall) is a frequently used command-line tool in ROS that is distributed separately. It enables you to easily download many source trees for ROS packages with one command.
+
+To install this tool on Ubuntu, run:
+```
+sudo apt-get install python-rosinstall
+```
+
+###8. Verifying OS name###
+Make sure your OS name defined at /etc/lsb-release is as the following. Since ros does not recognize Linaro as an OS, this is necessary.
+```
+nano /etc/lsb-release
+```
+The following is for Ubuntu 14.04, trusty. Modify the release number and name as per your target.
+```
+DISTRIB_ID=Ubuntu
+DISTRIB_RELEASE=14.04
+DISTRIB_CODENAME=trusty
+DISTRIB_DESCRIPTION="Ubuntu 14.04"
+```
