@@ -34,7 +34,7 @@ This process is an alternative to the previous two. With these instructions, ins
 
 4. After about a minute your screen should show the login prompt. Sign in.
 <p>User: ubuntu</p>
-<p>Password: ubuntu</p>
+<p>Password: temppwd</p>
 
 5. You should now have Ubuntu terminal. The micro SD card is no longer needed.
 
