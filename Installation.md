@@ -16,8 +16,20 @@
 
 2. Locate the "boot" button next to the micro SD card slot. It is labeled "S2" on Rev. C. While holding down this button, apply power to the board. Continue to hold the 'boot' button until the USER LEDs begin to flash. It is recommended that you use a 5V external power source. USB power may not be sufficient.
 
-3. After about a minute your screen should show the login prompt. Sign in
+3. After about a minute your screen should show the login prompt. Sign in.
 <p>User: ubuntu</p>
 <p>Password: ubuntu</p>
 
 4. You should now have Ubuntu terminal. Remember that any time you want to boot from micro SD you may have to hold down the 'boot' button. If you don't the BBB may just boot from whatever is on the eMMC.
+
+##Flashing Ubuntu to the eMMC##
+
+This process is equivalent to the previous one. However, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black.
+
+1. Follow the instructions above, except download the version of [Ubuntu with the eMMC flasher](https://rcn-ee.net/deb/flasher/trusty/BBB-eMMC-flasher-ubuntu-14.04-console-armhf-2014-08-13-2gb.img.xz).
+
+2. When booting the BeagleBone Black with this micro SD card, pause at the login screen for about 10 minutes. During this time the image will be flashed to the eMMC.
+
+3. After about 10 minutes have passed the 4 LEDs should be solid and not flickering. Remove the power, remove the mirco SD, and then re-apply power to the board.
+
+4. 
