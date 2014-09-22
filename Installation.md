@@ -17,7 +17,7 @@
 2. Locate the "boot" button next to the micro SD card slot. It is labeled "S2" on Rev. C. While holding down this button, apply power to the board. Continue to hold the 'boot' button until the USER LEDs begin to flash. It is recommended that you use a 5V external power source. USB power may not be sufficient.
 
 3. After about a minute your screen should show the login prompt. Sign in
-User: ubuntu
-Password: ubuntu
+<p>User: ubuntu</p>
+<p>Password: ubuntu</p>
 
 4. You should now have Ubuntu terminal. Remember that any time you want to boot from micro SD you may have to hold down the 'boot' button. If you don't the BBB may just boot from whatever is on the eMMC.
