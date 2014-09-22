@@ -24,7 +24,7 @@
 
 ##Flashing Ubuntu to the eMMC##
 
-This process is equivalent to the previous one. However, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black.
+This process is an alternative to the previous two. With these instructions, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black. At that point, the micro SD card is no longer needed.
 
 1. Follow the instructions above, except download the version of [Ubuntu with the eMMC flasher](https://rcn-ee.net/deb/flasher/trusty/BBB-eMMC-flasher-ubuntu-14.04-console-armhf-2014-08-13-2gb.img.xz).
 
@@ -32,4 +32,12 @@ This process is equivalent to the previous one. However, instead of booting from
 
 3. After about 10 minutes have passed the 4 LEDs should be solid and not flickering. Remove the power, remove the mirco SD, and then re-apply power to the board.
 
-4. 
+4. After about a minute your screen should show the login prompt. Sign in.
+<p>User: ubuntu</p>
+<p>Password: ubuntu</p>
+
+5. You should now have Ubuntu terminal. The micro SD card is no longer needed.
+
+##Install ROS Indigo##
+
+1. 
