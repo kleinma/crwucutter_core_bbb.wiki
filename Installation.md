@@ -90,6 +90,7 @@ sudo apt-get install python-rosdep
 sudo rosdep init
 rosdep update
 ```
+Note: Make sure that you do not type `sudo` before `rosdep update`. It may cause problems later.
 
 ###6. Environment setup###
 It's convenient if the ROS environment variables are automatically added to your bash session every time a new shell is launched:
