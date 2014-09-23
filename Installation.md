@@ -95,7 +95,7 @@ Note: Do not run `rosdep update` with sudo. It is not required and will result i
 ###6. Environment setup###
 It's convenient if the ROS environment variables are automatically added to your bash session every time a new shell is launched:
 ```
-echo "source /opt/ros/hydro/setup.bash" >> ~/.bashrc
+echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
