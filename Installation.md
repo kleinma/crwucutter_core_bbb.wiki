@@ -117,7 +117,7 @@ The following is for Ubuntu 14.04, trusty. Modify the release number and name as
 DISTRIB_ID=Ubuntu
 DISTRIB_RELEASE=14.04
 DISTRIB_CODENAME=trusty
-DISTRIB_DESCRIPTION="Ubuntu 14.04"
+DISTRIB_DESCRIPTION="Ubuntu 14.04.1 LTS"
 ```
 
 ##Project 0##
