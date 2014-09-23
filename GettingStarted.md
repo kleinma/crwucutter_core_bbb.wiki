@@ -4,7 +4,7 @@ Welcome to the team. There are probably a bunch of questions you have, but hopef
 
 # Installation
 
-To do any development you must have a BeagleBone Black running Ubuntu 13.04. If you are using a lab BealgleBone Black, you should create your own installation on a microSD card. Contact the [beaglebone Slack channel](https://cwrucutter.slack.com/messages/beaglebone/) and we will get you one. Some development can be done using a personal computer outside of the lab. For this you must set up your own environment.
+To do any development you must have a BeagleBone Black running Ubuntu 14.04 (version may change). If you are using a lab BealgleBone Black, you should create your own installation on a microSD card. Contact the [beaglebone Slack channel](https://cwrucutter.slack.com/messages/beaglebone/) and we will get you one. Some development can be done using a personal computer outside of the lab. For this you must set up your own environment.
 
 See the [Installation page](../Installation) to see how you can set up a BeagleBone Black for work with the team code and tools.
 
