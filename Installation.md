@@ -26,9 +26,9 @@
 
 This process is an alternative to the previous two. With these instructions, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black. At that point, the micro SD card is no longer needed.
 
-1. Follow the instructions above, except download the version of [Ubuntu with the eMMC flasher](https://rcn-ee.net/deb/flasher/trusty/BBB-eMMC-flasher-ubuntu-14.04-console-armhf-2014-08-13-2gb.img.xz).
+1. Follow the instructions above, except download the version of [Ubuntu with the eMMC flasher](https://rcn-ee.net/deb/flasher/trusty/BBB-eMMC-flasher-ubuntu-14.04-console-armhf-2014-08-13-2gb.img.xz). The difference between this file and the previous image is that this comes with scripts that will flash the eMMC and perform some basic setup. Otherwise, they are the same.
 
-2. When booting the BeagleBone Black with this micro SD card, pause at the login screen for about 10 minutes. During this time the image will be flashed to the eMMC.
+2. When booting the BeagleBone Black with this micro SD card, pause at the login screen for about 10 minutes. You can release the "boot" button. During this time the image will be flashed to the eMMC.
 
 3. After about 10 minutes have passed the 4 LEDs should be solid and not flickering. Remove the power, remove the mirco SD, and then re-apply power to the board.
 
@@ -39,6 +39,11 @@ This process is an alternative to the previous two. With these instructions, ins
 5. You should now have Ubuntu terminal. The micro SD card is no longer needed.
 
 ##Install ROS Indigo##
+This will guide you in the installation of ROS Indigo. An installation of Ubuntu 14.04 as described above is necessary to proceed. Boot up the BeagleBone Black, log in, and make sure you are connected to the internet. To check this, type
+```
+ifconfig eth0
+```
+There should be a line that says <inet addr:> followed by an IP address. At the command prompt, do the following:
 
 ###1. Set your Local###
 Boost and some of the ROS tools require that the system local be set. You can set it with:
