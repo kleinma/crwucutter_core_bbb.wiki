@@ -12,7 +12,7 @@ See the [Installation page](Installation) to see how you can set up a BeagleBone
 
 Git is a type of Distributed Version Control System. If you don't know what that means don't worry. Just remember that Git is the tool that helps us manage all of our source code and files even when multiple people all over the world are working on them simultaneously.
 
-It is extremely important that you get used to working with Git. You *CANNOT* contribute anything to the team until you are comfortable enough with Git to: commit files, merge branches, update from the team repository, and submit pull requests. If any of these things seem unfamiliar to you then checkout the [Git Tutorials page](Git) (Coming).
+It is extremely important that you get used to working with Git. You *CANNOT* contribute anything to the team until you are comfortable enough with Git to: commit files, merge branches, update from the team repository, and submit pull requests. If any of these things seem unfamiliar to you then checkout the [Git Tutorials page](Git) (Coming soon!).
 
 # C++
 
