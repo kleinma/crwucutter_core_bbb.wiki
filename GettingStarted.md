@@ -6,13 +6,13 @@ Welcome to the team. There are probably a bunch of questions you have, but hopef
 
 To do any development you must have a BeagleBone Black running Ubuntu 14.04 (version may change). If you are using a lab BealgleBone Black, you should create your own installation on a microSD card. Contact the [beaglebone Slack channel](https://cwrucutter.slack.com/messages/beaglebone/) and we will get you one. Some development can be done using a personal computer outside of the lab. For this you must set up your own environment.
 
-See the [Installation page](../Installation) to see how you can set up a BeagleBone Black for work with the team code and tools.
+See the [Installation page](Installation) to see how you can set up a BeagleBone Black for work with the team code and tools.
 
 # Git
 
 Git is a type of Distributed Version Control System. If you don't know what that means don't worry. Just remember that Git is the tool that helps us manage all of our source code and files even when multiple people all over the world are working on them simultaneously.
 
-It is extremely important that you get used to working with Git. You *CANNOT* contribute anything to the team until you are comfortable enough with Git to: commit files, merge branches, update from the team repository, and submit pull requests. If any of these things seem unfamiliar to you then checkout the [Git Tutorials page](../Git/Home)
+It is extremely important that you get used to working with Git. You *CANNOT* contribute anything to the team until you are comfortable enough with Git to: commit files, merge branches, update from the team repository, and submit pull requests. If any of these things seem unfamiliar to you then checkout the [Git Tutorials page](Git) (Coming).
 
 # C++
 
