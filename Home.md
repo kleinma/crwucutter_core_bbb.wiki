@@ -5,8 +5,8 @@ This contains the links to the main sections of the team wiki. If you are new to
 # Getting Started
 - [Getting Started](GettingStarted/Home)
 - [Installation](Installation)
-- [Building](Building)
-- [Launching](LaunchFiles/Home)
+- [Building](Building) (Coming Soon)
+- [Launching](LaunchFiles/Home) (Coming Soon)
 
 # Team Info
 - [Team Members](Team/Home)
