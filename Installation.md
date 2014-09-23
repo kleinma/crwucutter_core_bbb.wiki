@@ -121,4 +121,4 @@ DISTRIB_DESCRIPTION="Ubuntu 14.04.1 LTS"
 ```
 
 ###9. Start programming!###
-Try out [Project 0](Project 0)! In this short tutorial you will learn about the basic functionality of ROS by creating a basic subscriber and publisher node and using built-in ROS tools to interact with them.
+Try out [Project 0](Project 0)(Coming Soon!)! In this short tutorial you will learn about the basic functionality of ROS by creating a basic subscriber and publisher node and using built-in ROS tools to interact with them.
