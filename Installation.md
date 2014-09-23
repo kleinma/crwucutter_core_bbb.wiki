@@ -119,3 +119,6 @@ DISTRIB_RELEASE=14.04
 DISTRIB_CODENAME=trusty
 DISTRIB_DESCRIPTION="Ubuntu 14.04"
 ```
+
+##Project 0##
+In this short project you will learn about the basic functionality of ROS by creating a basic subscriber and publisher node and using built-in ROS tools to interact with them.
