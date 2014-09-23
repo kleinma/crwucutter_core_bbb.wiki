@@ -43,7 +43,7 @@ This will guide you in the installation of ROS Indigo. An installation of Ubuntu
 ```
 ifconfig eth0
 ```
-There should be a line that says <inet addr:> followed by an IP address. At the command prompt, do the following:
+There should be a line that says `inet addr:` followed by an IP address. At the command prompt, do the following:
 
 ###1. Set your Local###
 Boost and some of the ROS tools require that the system local be set. You can set it with:
