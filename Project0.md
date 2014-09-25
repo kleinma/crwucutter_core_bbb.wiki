@@ -1,4 +1,4 @@
-#Project 0: And Intro to ROS#
+#Project 0: An Intro to ROS#
 In this short project we will take a quick look at the two biggest players in ROS: nodes and topics. We will write two nodes (or programs) which will run simultaneously. One node will publish messages to a topic (think of it as a mailbox that only allows a specific type of mail or message) and the other node will subscribe to messages published on that topic. This is the way in which nodes pass information to one another.
 
 The cool thing is that the subscriber doesn't care who is talking to it and the publisher doesn't care who it's talking to. All they care about is getting the message out or reading the message.
