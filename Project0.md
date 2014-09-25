@@ -5,10 +5,16 @@ The cool thing is that the subscriber doesn't care who is talking to it and the 
 
 An example of this on a robot is a navigation node, `nav_node.cpp`, and a map creation node, `map_creation_node1.cpp`. `nav_node.cpp` subscribes to a topic (the special mailbox) where only "map" messages can be placed. It needs a "map" message, because its algorithm looks at a map in order to decide where to go.
 
-Now let's consider `map_creation_node1.cpp`. Suppose this node just reads a hard coded file on the computer, bundles that information up as a "map" message, and then publishes that "map" message to the topic that `nav_node.cpp` is subscribing to. Now the navigation node has something to read! Now this is where things get interesting. Say, someone decides to write another node `map_creation_node2.cpp`. Instead of just reading from a file on the computer, this node gets information from cameras and LIDAR and creates a map on the fly. It bundles this map up into a "map" message and publishes it to the same topic as `map_creation_node1.cpp`. So now, we can close down our first publisher node, run our new publisher node, and the navigation node begins navigating with the new map without making any changes. In fact, it doesn't even know a new node is publishing those messages!
+Now let's consider `map_creation_node1.cpp`. Suppose this node just reads a hard coded file that we put on the computer. This file contains all the information that we would want to put in a map. It then bundles that information up as a "map" message, and then publishes that "map" message to the topic that `nav_node.cpp` is subscribing to. Now the navigation node has something to read!
 
-It's this ability to easily create modular, massively distributed systems that makes ROS so powerful and useful for robotics.
+Now this is where things get interesting. Say, someone decides to write another node `map_creation_node2.cpp`. Instead of just reading from a file on the computer, this node gets information from cameras and LIDAR and creates a map on the fly! It formats this map as a "map" message and publishes it to the same topic as `map_creation_node1.cpp`. So now, we can close down `map_creation_node1.cpp`, run `map_creation_node2.cpp`, and the `nav_node.cpp` begins navigating with the new map without us making any chances to its code. In fact, it doesn't even know a new node is publishing those messages!
+
+It's this ability to easily create modular, massively distributed systems that makes ROS so powerful and useful for robotics. And that's why we're going to learn how to use it!
 
 So, onto our first project.
 
-##Step 1:##
+##Step 1: Creating a Package##
+ROS bundles bits of code and other important files that have a similar purpose into things called **packages**. From ROS's webpage:
+
+> Software in ROS is organized in packages. A package might contain ROS nodes, a ROS-independent library, a dataset, configuration files, a third-party piece of software, or anything else that logically constitutes a useful module. The goal of these packages it to provide this useful functionality in an easy-to-consume manner so that software can be easily reused. In general, ROS packages follow a "Goldilocks" principle: enough functionality to be useful, but not too much that the package is heavyweight and difficult to use from other software.
+
