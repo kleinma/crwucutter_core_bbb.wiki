@@ -15,7 +15,7 @@ So, onto our first project.
 
 ###Step 1: Create a Workspace###
 
-A workspace is just a folder where you keep all your code. Create a directory called `ros_workspace/src` in your home directory `~/`, navigate to that folder using `cd`, and initialize the folder as your workspace using `catkin_init_workspace`.
+A workspace is a folder that is organized in a standard way. It has code (`.cpp` and `.py` files) and files that help compile and build your code. Create a directory called `ros_workspace/src` in your home directory `~/`, navigate to that folder using `cd`, and initialize the folder as your workspace using `catkin_init_workspace`.
 
 ```
 mkdir -p ~/ros_workspace/src
@@ -30,13 +30,17 @@ cd ~/ros_workspace/
 catkin_make
 ```
 
-Now we have a `~/ros_workspace/devel` folder that contains a `setup.bash` file. Let's source this.
+Now we have a `~/ros_workspace/devel` folder that contains a `setup.bash` file. Sourcing this file will overlay this workspace on top of your environment. To understand more about this see the general catkin documentation: [catkin](http://wiki.ros.org/catkin).
 
 ```
-source devel/setup.bash
+source ~/ros_workspace/devel/setup.bash
 ```
 
-You can read more about catkin if you'd like. But, it's essentially a way of organizing and building your code. You don't really have to know what's going on.
+If you plan on always working in this workspace, add this line to `~/.bashrc`. You can just open up your favorite text editor and add the line to the end of the document.
+
+```
+nano ~/.bashrc
+```
 
 ##Step 2: Creating a Package##
 ROS bundles bits of code and other important files that have a similar purpose into things called **packages**. From ROS's webpage:
