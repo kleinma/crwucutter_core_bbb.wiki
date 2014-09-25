@@ -120,5 +120,8 @@ DISTRIB_CODENAME=trusty
 DISTRIB_DESCRIPTION="Ubuntu 14.04.1 LTS"
 ```
 
-###9. Start programming!###
+###9. Install g++###
+```sudo apt-get update && sudo apt-get install build-essential```
+
+###10. Start programming!###
 Try out [Project 0](Project 0) (Coming Soon!)! In this short tutorial you will learn about the basic functionality of ROS by creating a basic subscriber and publisher node and using built-in ROS tools to interact with them.
