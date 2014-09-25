@@ -13,8 +13,28 @@ It's this ability to easily create modular, massively distributed systems that m
 
 So, onto our first project.
 
+###Step 1: Create a Workspace###
+
+A workspace is just a folder where you keep all your code. Create a directory called `ros_workspace/src` in your home directory `~/`, navigate to that folder using `cd`, and initialize the folder as your workspace using `catkin_init_workspace`.
+
+> mkdir -p ~/ros_workspace/src
+> cd ~/ros_workspace/src
+> catkin_init_workspace
+
+You know have a `CMakeLists.txt` file located in `~/ros_workspace/src`. This file gives the command `catkin_make` the instruction for compiling and building your code, even though you don't have any yet. So, let's try it out!
+
+> cd ~/ros_workspace/
+> catkin_make
+
+Now we have a `~/ros_workspace/devel` folder that contains a `setup.bash` file. Let's source this.
+
+```
+source devel/setup.bash
+```
+
+You can read more about catkin if you'd like. But, it's essentially a way of organizing and building your code. You don't really have to know what's going on.
+
 ##Step 1: Creating a Package##
 ROS bundles bits of code and other important files that have a similar purpose into things called **packages**. From ROS's webpage:
 
 > Software in ROS is organized in packages. A package might contain ROS nodes, a ROS-independent library, a dataset, configuration files, a third-party piece of software, or anything else that logically constitutes a useful module. The goal of these packages it to provide this useful functionality in an easy-to-consume manner so that software can be easily reused. In general, ROS packages follow a "Goldilocks" principle: enough functionality to be useful, but not too much that the package is heavyweight and difficult to use from other software.
-
