@@ -1,5 +1,5 @@
 #Project 0: An Intro to ROS#
-In this short project we will take a quick look at the two biggest players in ROS: **nodes** and **topics**. We will write two nodes (i.e. programs) which will run simultaneously. One node will publish **messages** to a **topic** (think of a **topic** as a mailbox that only allows a specific type of mail and a **message** as one piece of that mail) and the other node will subscribe to messages published on that topic. This is the way in which nodes pass information to one another.
+In this short project we will take a quick look at the two biggest players in ROS: **nodes** and **topics**. We will write two nodes (i.e. programs) which will run simultaneously. One node will publish **messages** to a **topic** (think of a topic as a mailbox that only allows a specific type of mail and a message as one piece of that mail) and the other node will subscribe to messages published on that topic. This is the way in which nodes pass information to one another.
 
 The cool thing is that the subscriber doesn't care who is talking to it and the publisher doesn't care who it's talking to. All they care about is getting the message out or reading the message.
 
