@@ -46,3 +46,42 @@ nano ~/.bashrc
 ROS bundles bits of code and other important files that have a similar purpose into things called **packages**. From ROS's webpage:
 
 > Software in ROS is organized in packages. A package might contain ROS nodes, a ROS-independent library, a dataset, configuration files, a third-party piece of software, or anything else that logically constitutes a useful module. The goal of these packages it to provide this useful functionality in an easy-to-consume manner so that software can be easily reused. In general, ROS packages follow a "Goldilocks" principle: enough functionality to be useful, but not too much that the package is heavyweight and difficult to use from other software.
+
+Navigate to the `src` folder in your workspace and use `catkin_create_pkg` to create a package called `minimal_nodes` along with the necessary dependencies. We'll use `roscpp` and `std_msgs` in this example.
+
+```
+cd ~/ros_workspace/src
+catkin_create_pkg minimal_nodes roscpp std_msgs
+```
+
+###Step 3: Write a Publisher Node###
+
+```
+#include <ros/ros.h>
+#include <std_msgs/Float64.h>
+int main(int argc, char **argv)
+{
+ros::init(argc,argv,"minimal_publisher1"); // name of this node will be "minimal_publisher1"
+ros::NodeHandle n; // two lines to create a publisher object that can talk to ROS
+ros::Publisher my_publisher_object = n.advertise<std_msgs::Float64>("topic1",1);
+//"topic1" is the name of the topic to which we will publish
+// the "1" argument says to use a buffer size of 1; could make larger, if expect network backups
+std_msgs::Float64 input_float; //create a variable of type "Float64", which can be found by: roscd std_msgs
+// and looking at the message type defined there.
+// any message published on a ROS topic must have a pre-defined format, so subscribers know how to
+// interpret the serialized data transmission
+ros::Rate naptime(1); //create a ros object from the ros “Rate” class; set the sleep timer for 1Hz repetition rate
+input_float.data=0.0;
+while(ros::ok()) // do work here in infinite loop (desired for this example), but terminate if detect ROS has faulted
+ {
+ // this loop has not sleep timer, and thus it will consume excessive CPU time
+ // expect one core to be 100% dedicated to this small task
+ input_float.data = input_float.data+0.001; //increment by 0.001 each iteration
+ my_publisher_object.publish(input_float); // publish the value--of type Float64-- to the topic "topic1"
+ //next line will cause the loop to sleep for the balance of the desired period to achieve the specified loop frequency
+ naptime.sleep();
+ }
+}
+```
+
+Other guides to ROS are here and [here](http://www.cse.sc.edu/~jokane/agitr/agitr-letter.pdf).
