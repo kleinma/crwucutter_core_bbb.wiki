@@ -30,7 +30,7 @@ cd ~/ros_workspace/
 catkin_make
 ```
 
-Now we have a `~/ros_workspace/devel` folder that contains a `setup.bash` file. Sourcing this file will overlay this workspace on top of your environment. To understand more about this see the general catkin documentation: [catkin](http://wiki.ros.org/catkin).
+Now we have a `~/ros_workspace/devel` folder that contains a `setup.bash` file. Sourcing this file will overlay this workspace on top of your environment. In other words, this script allows ROS to find the packages that are contained in your workspace. Don’t forget this process will have to be done on every new terminal instance! To understand more about this see the general catkin documentation: [catkin](http://wiki.ros.org/catkin).
 
 ```
 source ~/ros_workspace/devel/setup.bash
