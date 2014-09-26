@@ -36,7 +36,7 @@ Now we have a `~/ros_workspace/devel` folder that contains a `setup.bash` file. 
 source ~/ros_workspace/devel/setup.bash
 ```
 
-If you plan on always working in this workspace, add this line to `~/.bashrc`. You can just open up your favorite text editor and add the line to the end of the document. This will make sure that this happens every time you open a terminal (command line).
+If you plan on always working in this workspace, add this line to `~/.bashrc`. You can just open up your favorite text editor and add the line to the end of the document. This will make sure that this happens every time you open a terminal (command line). Otherwise you must type it every time.
 
 ```
 nano ~/.bashrc
