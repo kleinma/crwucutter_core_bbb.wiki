@@ -145,6 +145,8 @@ So, that's the publisher node! We're almost at a place were we can compile and r
 
 ###Step 4: Edit `CMakeLists.txt'###
 
+The `CMakeLists.txt` file contains instructions the tell catkin how to compile and build your code. You must manually include which code you want compiled and which dependencies your package needs. Remember `roscpp` and `std_msgs`. These are dependencies that our `minimal_publisher.cpp` node use.
+
 ###Step 5: Write a Subscriber Node###
 
 ```
