@@ -67,16 +67,16 @@ First, make sure your Debian package index is up-to-date:
 ```
 sudo apt-get update
 ```
-There are many different libraries and tools in ROS. Most of the default configurations do not yet compile fully on ARM. You can also install ROS packages individually.
+There are many different libraries and tools in ROS. Most of the default configurations do not yet compile fully on ARM. We will install only the base packages to begin with. You can always install ROS packages individually.
 
 **ROS-Base: (Bare Bones)** ROS package, build, and communication libraries. No GUI tools.
 ```
-sudo apt-get install ros-hydro-ros-base
+sudo apt-get install ros-indigo-ros-base
 
 ```
 **Individual Package:** You can install a specific ROS package (replace underscores with dashes of the package name):
 ```
-sudo apt-get install ros-hydro-PACKAGE
+sudo apt-get install ros-indigo-PACKAGE
 ```
 To find available packages, use:
 ```
