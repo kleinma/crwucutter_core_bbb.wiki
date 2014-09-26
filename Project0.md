@@ -117,4 +117,13 @@ int main(int argc, char **argv)
 }
 ```
 
+###Step 5. Create a Launch File###
+
+```
+<launch> 
+ <node name= "minimal_publisher" pkg= "minimal_nodes" type= "minimal_publisher" /> 
+ <node name= "minimal_subscriber" pkg= "minimal_nodes" type= "minimal_subscriber" /> 
+</launch>
+```
+
 Other guides to ROS are here and [here](http://www.cse.sc.edu/~jokane/agitr/agitr-letter.pdf).
