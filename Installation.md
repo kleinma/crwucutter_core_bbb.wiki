@@ -120,10 +120,13 @@ DISTRIB_CODENAME=trusty
 DISTRIB_DESCRIPTION="Ubuntu 14.04.1 LTS"
 ```
 
-###9. Install g++###
-And you will need this to actually compile code!
+###9. Install g++ and git###
+And you will need first line to actually compile code! The second line gives you the ability to use `git` which will come in handy when managing your code!
 
-```sudo apt-get install build-essential```
+```
+sudo apt-get install libcurl4-gnutls-dev libexpat1-dev gettext libz-dev libssl-dev build-essential
+sudo apt-get install git-all
+```
 
 
 ###10. Install a Desktop Environment (Optional)###
