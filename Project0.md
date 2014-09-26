@@ -54,7 +54,24 @@ cd ~/ros_workspace/src
 catkin_create_pkg minimal_nodes roscpp std_msgs
 ```
 
+This will create a folder in `~/ros_workspace/src` called `minimal_nodes`. Navigate to this folder and take a look at what's inside.
+
+```
+cd minimal_nodes
+ls
+```
+
+You'll notice that there is another folder called `src`. This stands for "source" and is the folder where your actual code will reside. There is also a file called `CMakeList.txt`, which we will talk about later. Ignore everything else for now.
+
 ###Step 3: Write a Publisher Node###
+
+Now it is time to actually start writing code! Navigate to this new `src` folder using the `cd` command. (`cd` stands for "change directory" if you haven't figured that out by now.) We now want to create a file called `minimal_publisher.cpp`. You can do this in a number of different ways. If you are new to this and are working from the command line, try
+
+```
+nano minimal_publisher.cpp
+```
+
+This will open up a text editor with a blank document. Copy and paste the following code into the editor. Then press "Ctr+x" to close nano, "y" to save the file, "Enter" to save the file as `minimal_publisher.cpp`.
 
 ```
 #include <ros/ros.h>
@@ -70,8 +87,8 @@ std_msgs::Float64 input_float; //create a variable of type "Float64", which can 
 // and looking at the message type defined there.
 // any message published on a ROS topic must have a pre-defined format, so subscribers know how to
 // interpret the serialized data transmission
-ros::Rate naptime(1); //create a ros object from the ros “Rate” class; set the sleep timer for 1Hz repetition rate
 input_float.data=0.0;
+ros::Rate naptime(1); //create a ros object from the ros “Rate” class; set the sleep timer for 1Hz repetition rate
 while(ros::ok()) // do work here in infinite loop (desired for this example), but terminate if detect ROS has faulted
  {
  // this loop has not sleep timer, and thus it will consume excessive CPU time
@@ -84,7 +101,51 @@ while(ros::ok()) // do work here in infinite loop (desired for this example), bu
 }
 ```
 
-###Step 4: Write a Subscriber Node###
+Now let's take a look at what this code actually does. The first two lines are ROS specific. `ros/ros.h` gives us the ability to create nodes, create topics, and publish messages to or subscribe to messages on those topics. It also gives us some time related functions.
+
+The next is `std_msgs/Float64.h`, which is are first experience with a message. Messages differ slightly from plain old variables. Messages are very specific types of objects. The one here is just a simple floating point 64 bit number. However, messages can get more complicated and represent things like the robot's state or the data from a LIDAR scan. The nice thing about creating standard messages is that if we decide what a LIDAR scan message should look like, then any program that uses LIDAR data can read from any LIDAR as long as it uses the standard message type.
+
+```
+#include <ros/ros.h>
+#include <std_msgs/Float64.h>
+```
+
+The first three lines of code inside the `main` function set up the node and a topic. `ros::init` initializes the node and gives it a name. We choose `minimal_publisher`. However, `minimal_publisher` or anything else would have worked. Just make sure you don't have two nodes with the same name! This is a quick way to get strange errors when running lots of nodes at once.
+
+Next, `ros::NodeHandle` create a NodeHandle object. And then we use that in the third line to create a publisher that publishes `Float64`s on `topic1`. The `1` at the end of that line indicates that number of messages that are stored in a buffer. In robotics, we often only care about the last known information. So, we will often just stick a 1 in this spot.
+
+```
+ros::init(argc,argv,"minimal_publisher1");
+ros::NodeHandle n;
+ros::Publisher my_publisher_object = n.advertise<std_msgs::Float64>("topic1",1);
+```
+
+We then create a variable of the type `Float64` and initialize it to zero. Notice the `.data` part. We do this because a `Float64` is actually an object and `data` is a parameter of that object. This may seem redundant. However, it is important as we begin to use more complicated message types.
+
+```
+std_msgs::Float64 input_float;
+input_float.data=0.0;
+```
+
+Let's skip the `ros::Rate` command and jump into the while loop. The while loop is set to run continually until `ros::ok()` returns false, which indicates that ROS has halted. This will happen if you halt `roscore`, which we will discuss later. Inside the loop we increment our our `input_float.data` by a little bit and then publish our message.
+
+```
+input_float.data = input_float.data+0.001;
+my_publisher_object.publish(input_float);
+``` 
+
+And that's it! We are publishing a `Float64` called `input_float` to `topic1`. Now, let's quickly revisit the code that we skipped over. First, we create an object of the `Rate` class called `naptime`. The `1` sets the sleeper timer for a 1 Hz repetition rate. Inside the loop, we call the member function `sleep()' to give the MCU one second to rest between iterations. Take this out and you will notice that all of your resources will be devoted to this one node.
+
+```
+ros::Rate naptime(1);
+naptime.sleep();
+```
+
+So, that's the publisher node! We're almost at a place were we can compile and run it. But first we have to revisit the `CMakeLists.txt` file we saw earlier.
+
+###Step 4: Edit `CMakeLists.txt'###
+
+###Step 5: Write a Subscriber Node###
 
 ```
 #include<ros/ros.h>
