@@ -121,7 +121,23 @@ DISTRIB_DESCRIPTION="Ubuntu 14.04.1 LTS"
 ```
 
 ###9. Install g++###
+And you will need this to actually compile code!
+
 ```sudo apt-get install build-essential```
 
-###10. Start programming!###
-Try out [Project 0](Project0) (Coming Soon!)! In this short tutorial you will learn about the basic functionality of ROS by creating a basic subscriber and publisher node and using built-in ROS tools to interact with them.
+
+###10. Install a Desktop Environment (Optional)###
+If using a mouse and clicking on things makes you feel more comfortable, feel free to install desktop environment, like the light-weight xfce.
+
+```
+sudo apt-get install xfce4
+````
+
+and start it by typing
+
+```
+startxfce4
+```
+
+###11. Start programming!###
+Try out [Project 0](Project0)! In this short tutorial you will learn about the basic functionality of ROS by creating **nodes** that **publish messages** to and **subscribe** to **messages** from **topics**. You will also learn how to use some of the built-in ROS tools to interact with these nodes and topics.
