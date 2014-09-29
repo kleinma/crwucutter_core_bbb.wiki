@@ -184,7 +184,9 @@ roscd minimal_nodes
 cd src
 ```
 
+The `roscd` command combs through all the packages in your environment and finds the folder you are looking for. This is part of the reason why we "source" our `setup.bash` files, so that commands like `roscd` know where to search.
 
+In the `src` folder, let's create a new node called `minimal_subscriber.cpp`. We can do this using `nano` again. Copy and paste the following code into this empty file, save your file, and exit.
 
 ```
 #include<ros/ros.h>
@@ -214,6 +216,21 @@ int main(int argc, char **argv)
  // forces refreshing wakeups upon new data arrival
  // main program essentially hangs here, but it must stay alive to keep the callback function alive
  return 0; // should never get here, unless roscore dies
+}
+```
+
+Let's take a look at the similarities between this subscriber node and our previous publisher node.
+
+```
+#include<ros/ros.h>
+#include<std_msgs/Float64.h>
+int main(int argc, char **argv)
+{
+ ros::init(argc,argv,"minimal_subscriber");
+ ros::NodeHandle n;
+ ros::Subscriber my_subscriber_object= n.subscribe("topic1",1,myCallback);
+ ...
+ return 0;
 }
 ```
 
