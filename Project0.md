@@ -147,6 +147,34 @@ So, that's the publisher node! We're almost at a place were we can compile and r
 
 The `CMakeLists.txt` file contains instructions the tell catkin how to compile and build your code. You must manually include which code you want compiled and which dependencies your package needs. Remember `roscpp` and `std_msgs`. These are dependencies that our `minimal_publisher.cpp` node use.
 
+So, if we `cd` into the folder containing our `minimal_nodes` package, we will see a file called `CMakeLists.txt`. There will be one of these in any package we make. Edit that file using your favorite text editor. (Try `nano` if you don't have a favorite!) You'll see a lot of stuff in there. Don't worry about it! Just scroll down to the part that says
+
+```
+# add_executable(minimal_nodes_node src/minimal_nodes_node.cpp)
+```
+
+The `#` sign means that that line is commented out. This line of code is actually just acting as a template. We want to write a line below it that fill is our new node name for `minimal_nodes_node`.
+
+```
+add_executable(minimal_publisher src/minimal_publisher.cpp)
+```
+
+Note that we didn't add a `#` this this line. Slightly below you will see a line that looks like this.
+
+```
+# target_link_libraries(minimal_nodes_node
+#   ${catkin_LIBRARIES}
+# )
+```
+
+Again, we want to replace this template with our own. (Unlike the template, I like to put everything on the same line.)
+
+```
+target_link_libraries(minimal_publisher ${catkin_LIBRARIES})
+```
+
+That's it! Now exit the editor and save your work.
+
 ###Step 5: Write a Subscriber Node###
 
 ```
