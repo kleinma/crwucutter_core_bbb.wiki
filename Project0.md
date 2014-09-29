@@ -177,6 +177,15 @@ That's it! Now exit the editor and save your work.
 
 ###Step 5: Write a Subscriber Node###
 
+So, we have a node that is publishing a `Float64` to a topic. Let's make a node that subscribes to that topic and then prints what it hears to the terminal window. We will put this subscriber node in the same package as our publisher node. So start by navigating to the `src` directory in our `minimal_nodes` package. You can also use the ROS specific command `roscd`.
+
+```
+roscd minimal_nodes
+cd src
+```
+
+
+
 ```
 #include<ros/ros.h>
 #include<std_msgs/Float64.h>
