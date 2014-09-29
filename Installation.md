@@ -22,6 +22,60 @@
 
 4. You should now have Ubuntu terminal. Remember that any time you want to boot from micro SD you may have to hold down the 'boot' button. If you don't the BBB may just boot from whatever is on the eMMC.
 
+##Expand the Partition on the MicroSD Card##
+
+The linux parition on that you just installed on the microSD card will not fill up all the space. Therefore, you might run into some problems as you install other programs. In order to minimize the chances of this happening, we will expand the partition to fill more of the card.
+
+1. Start by using `fdisk` to edit the partitions on the microSD card.
+
+```
+fdisk /dev/mmcblk0
+```
+
+When you type `p`, you will see the following:
+
+```
+Command (m for help): p
+
+Disk /dev/mmcblk0: 8270 MB, 8270118912 bytes
+4 heads, 16 sectors/track, 252384 cylinders, total 16152576 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x80000000
+
+        Device Boot      Start         End      Blocks   Id  System
+/dev/mmcblk0p1   *        2048        4095        1024    1  FAT12
+/dev/mmcblk0p2            4096     3751935     1873920   83  Linux
+
+Command (m for help):
+```
+
+Depending on your setup and microSD card size, you may see different numbers. Next, enter `d` to delete a partition and then enter `2` for partition 2 (`/dev/mmcblk0p2`). Entering `p` again will show that you have deleted `/dev/mmcblk0p2`.
+
+Now create a new partition by entering `n` then `p` and then `2`. You should hit enter to have your default start sector used. You can make your end sector whatever you want in case you don't want to use your whole micro SD but you can just hit enter to use the default. The terminal will look something like this:
+
+```
+Command (m for help): n
+Partition type:
+   p   primary (1 primary, 0 extended, 3 free)
+   e   extended
+Select (default p): p
+Partition number (1-4, default 2): 2
+First sector (4096-16152576, default 4096): 
+Using default value 4096
+Last sector, +sectors or +size{K,M,G} (4096-16152576, default 16152576): 
+Using default value 16152576
+```
+
+If you are satisfied with your changes at this point you can enter `w` to commit to your changes. If you want to cancel or restart just enter `<CTRL>+Z`.
+
+To finalize the changes, press the 'boot' button next to the microSD card slot and reboot the system. Holding the 'boot' button will make sure that the BeagleBone Black boots using the microSD card and not the on board memory.
+
+```
+sudo reboot
+```
+
 ##Flashing Ubuntu to the eMMC##
 
 This process is an alternative to the previous two. With these instructions, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black. At that point, the micro SD card is no longer needed.
