@@ -76,6 +76,27 @@ To finalize the changes, press the 'boot' button next to the microSD card slot a
 sudo reboot
 ```
 
+Lastly, after your BeagleBone Black reboots, you need to expand the file system. Enter the command `df`. You should see something resembling the following:
+
+```
+Filesystem     1K-blocks   Used Available Use% Mounted on
+rootfs           1811704 441152   1276856  26% /
+/dev/root        1811704 441152   1276856  26% /
+devtmpfs          253716      0    253920   0% /dev
+tmpfs              50772    252     50600   1% /run
+tmpfs               5120      0      5120   0% /run/lock
+tmpfs             101540      0    101540   0% /run/shm
+/dev/mmcblk0p1      1004    472       532  48% /boot/uboot
+```
+
+The run `resize2fs` to resize the partition.
+
+```
+resize2fs /dev/mmcblk0p2
+```
+
+This will take about a minute to complete. Entering `df` again will show a change in percentage of use for the file system. The file system of your OS on your micro SD card should now be expanded to use your card to it's full potential. You should now have room to install desktops such as ubuntu-desktop, xubuntu-desktop or Gnome-desktop.
+
 ##Flashing Ubuntu to the eMMC##
 
 This process is an alternative to the previous two. With these instructions, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black. At that point, the micro SD card is no longer needed.
