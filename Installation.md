@@ -76,7 +76,7 @@ To finalize the changes, press the 'boot' button next to the microSD card slot a
 sudo reboot
 ```
 
-Lastly, after your BeagleBone Black reboots, you need to expand the file system. Enter the command `df`. You should see something resembling the following:
+Lastly, after your BeagleBone Black reboots, you need to expand the file system. Enter the command `df -h`. You should see something resembling the following:
 
 ```
 Filesystem     1K-blocks   Used Available Use% Mounted on
