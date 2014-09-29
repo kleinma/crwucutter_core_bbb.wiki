@@ -92,7 +92,7 @@ tmpfs             101540      0    101540   0% /run/shm
 The run `resize2fs` to resize the partition.
 
 ```
-resize2fs /dev/mmcblk0p2
+sudo resize2fs /dev/mmcblk0p2
 ```
 
 This will take about a minute to complete. Entering `df` again will show a change in percentage of use for the file system. The file system of your OS on your micro SD card should now be expanded to use your card to it's full potential. You should now have room to install desktops such as ubuntu-desktop, xubuntu-desktop or Gnome-desktop.
