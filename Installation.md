@@ -6,7 +6,7 @@
 
 2. After you have downloaded the .img.xz file, extract the image. For **Windows**, use a program such as [7zip](http://www.7-zip.org/). (Once 7zip is installed, right click on .img.xz file you just downloaded and click 7zip > Extract Here, to extract the .img file.) For **OSX**, you can use [The Unarchiver](http://wakaba.c3.cx/s/apps/unarchiver.html). (Once The Unarchiver is installed, run it once to associate the file type .xz with it. Then just double click on the .img.xz file and click Extract.)
 
-3. Insert the micro SD card into your computer. In Windows, use [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download) to write the image onto your micro SD card. (Select the .img file that you extracted in the previous step under "Image File". Select the drive of your micro SD card under "Device". Click "Write".) In linux, use 'dd'. You can follow [this example](http://www.embeddedarm.com/support/faqs.php?item=10). Feel free to update with specifics if you get this to work. I believe you can do this in Disk Utility on a Mac. Again, feel free to update.
+3. Insert the micro SD card into your computer. In **Windows**, use [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download) to write the image onto your micro SD card. (Select the .img file that you extracted in the previous step under "Image File". Select the drive of your micro SD card under "Device". Click "Write".) In linux, use 'dd'. You can follow [this example](http://www.embeddedarm.com/support/faqs.php?item=10). Feel free to update with specifics if you get this to work. I believe you can do this in Disk Utility on a Mac. Again, feel free to update.
 
 4. Remove the micro SD card from your computer.
 
