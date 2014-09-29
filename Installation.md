@@ -97,7 +97,7 @@ sudo resize2fs /dev/mmcblk0p2
 
 This will take about a minute to complete. Entering `df` again will show a change in percentage of use for the file system. The file system of your OS on your micro SD card should now be expanded to use your card to it's full potential. You should now have room to install desktops such as ubuntu-desktop, xubuntu-desktop or Gnome-desktop.
 
-##Flashing Ubuntu to the eMMC##
+##Flashing Ubuntu to the eMMC (Optional)##
 
 This process is an alternative to the previous two. With these instructions, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black. At that point, the micro SD card is no longer needed.
 
