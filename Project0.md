@@ -219,7 +219,7 @@ int main(int argc, char **argv)
 }
 ```
 
-Let's take a look at the similarities between this subscriber node and our previous publisher node.
+Let's take a look at the similarities between this subscriber node and our previous publisher node. We include some header files, initialize the subscriber node, create a `NodeHandle` and setup a `Subscriber` object. Notice that `my_subscriber_object` subscribes to `topic1`, the same topic `minimal_publisher.cpp` publishes to!
 
 ```
 #include<ros/ros.h>
@@ -234,7 +234,47 @@ int main(int argc, char **argv)
 }
 ```
 
-###Step 5. Create a Launch File###
+Now look at the declaration of the `Subscriber` object again. Notice that there is one more argument in the `n.subscribe` function than there was in the `n.publish` function. This is a function that is called every time `my_subscriber_object` receives a message on `topic1`. Let's look at this function in more detail.
+
+```
+void myCallback(const std_msgs::Float64& message_holder)
+{
+ ROS_INFO("received value is: %f",message_holder.data);
+}
+```
+
+The function is called every time a message is published on `topic1`. This particular example doesn't do anything too interesting. `ROS_INFO` is a function that just prints to the console and is much more efficient that `cout`.
+
+There is one last piece of interesting code that we haven't mentioned yet.
+
+```
+ros::spin();
+```
+
+This is essentially a while loop that repeats every second so that our program doesn't just end. While it is looping, it allows our callback function to be called whenever a message is published to `topic1`.
+
+###Step 5. Run the Nodes!###
+
+Now it's time to see what these nodes actually do! The first thing we have to do every time we start publishing and subscribing to messages is run `roscore`. Just type it at the terminal and press enter. You can then open up a new terminal or press `Ctrl+Z` to make it run in the background.
+
+```
+roscore
+```
+
+Next, let's run our two nodes using the `rosrun <package> <node>` command.
+
+```
+rosrun minimal_nodes minimal_publisher
+```
+
+Open another terminal or send `minimal_publisher` to the background with `Ctrl+Z` and run `minimal_subscriber`.
+
+```
+rosrun minimal_nodes minimal_subscriber
+```
+
+###Step 6. Create a Launch File###
+
 
 ```
 <launch> 
