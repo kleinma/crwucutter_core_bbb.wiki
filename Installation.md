@@ -202,9 +202,9 @@ And you will need first line to actually compile code! The second line gives you
 sudo apt-get install libcurl4-gnutls-dev libexpat1-dev gettext libz-dev libssl-dev build-essential
 sudo apt-get install git-all
 ```
+If `git-all` is too big, try `git-flow` -- It should pull in what you need much faster.
 
-
-###10. Install a Desktop Environment (Optional)###
+###10a. Install a Desktop Environment (Optional)###
 If using a mouse and clicking on things makes you feel more comfortable, feel free to install desktop environment, like the light-weight xfce.
 
 ```
@@ -216,6 +216,54 @@ and start it by typing
 ```
 startxfce4
 ```
+
+###10b. Install a Console Environment (Optional)###
+If you don't have a display attached to the beaglebone black, there is no need to install a graphical interface. There are tools that make working with your beaglebone black over a network connection much easier. Foremost is GNU screen, which provides a persistent detachable & re-attachable console session and a load of powerful features like a searchable scrollback buffer.
+
+```
+sudo apt-get install screen
+```
+
+Here is a nice configuration file, which you can write to ~/.screenrc 
+
+```
+startup_message off
+autodetach on
+vbell on
+
+shell -${SHELL}
+defscrollback 4096
+
+attrcolor b ".I"
+termcapinfo xterm 'Co#256:AB=\E[48;5;%dm:AF=\E38;5;%dm'
+defbce on
+
+hardstatus on
+hardstatus alwayslastline
+hardstatus string '%{= kG}[ %{G}%H %{g}][%= %{= kw}%?%-Lw%?%{r}(%{W}%n*%f%t%?(%u)%?%{r})%{w}%?%+Lw%?%?%= %{g}][%{B} %m/%d %{W}%c %{g}]'
+```
+
+Some [basic screen commands can be found here](http://aperiodic.net/screen/quick_reference) or with a dash of google. 
+
+###10c. Setup Beaglebone black GPIO, I2C, and SPI###
+In order to use the low-level electrical capabilities of the BBB from a high-level language like python, you can use the [Adafruit Python GPIO](https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation-on-ubuntu) libraries. Easy installation steps can be found on the adafruit site, but to paraphrase: 
+
+```
+sudo ntpdate pool.ntp.org
+sudo apt-get update
+sudo apt-get install build-essential python-dev python-pip -y
+sudo pip install Adafruit_BBIO
+````
+That should install it, but it may not work. In such an event, you can thank the owner of [this github repo](https://github.com/cnobile2012/RobotControl/tree/master/contrib). Here are the steps modified for a user not named debian (replace <your username> with your username):
+
+0. `git clone https://github.com/cnobile2012/RobotControl.git`
+1. `cd RobotControl/contrib`
+2. `sudo cp 80-gpio.rules /etc/udev/rules.d/`
+3. `sed -i 's/debian/<your username>/' fix_udev_gpio.sh`
+4. `sudo cp fix_udev_gpio.sh /bin/` # the .sh file should be executable!
+5. `sudo groupadd gpio` # Creates a group named `gpio`.
+6. `sudo adduser <your username> gpio` # Add yourself to the `gpio` group.
+7. `sudo reboot` # Reboot the Beagle Bone
 
 ###11. Start programming!###
 Try out [Project 0](Project0)! In this short tutorial you will learn about the basic functionality of ROS by creating **nodes** that **publish messages** to and **subscribe** to **messages** from **topics**. You will also learn how to use some of the built-in ROS tools to interact with these nodes and topics.
