@@ -245,7 +245,7 @@ hardstatus string '%{= kG}[ %{G}%H %{g}][%= %{= kw}%?%-Lw%?%{r}(%{W}%n*%f%t%?(%u
 
 Some [basic screen commands can be found here](http://aperiodic.net/screen/quick_reference) or with a dash of google. 
 
-###10c. Setup Beaglebone black GPIO, I2C, and SPI###
+###10c. Setup Beaglebone black GPIO (Optional)###
 In order to use the low-level electrical capabilities of the BBB from a high-level language like python, you can use the [Adafruit Python GPIO](https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation-on-ubuntu) libraries. Easy installation steps can be found on the adafruit site, but to paraphrase: 
 
 ```
