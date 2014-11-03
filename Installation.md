@@ -271,6 +271,12 @@ To enable SPI, (and YMMV on this one so please add your experience) append this 
 optargs=capemgr.enable_partno=BB-SPIDEV0
 ```
 
+Also, add this line in `/etc/rc.local`:
+
+```
+chmod a+w /sys/devices/bone_capemgr.9/slots
+```
+
 Finally, reboot the Beagle Bone: `sudo reboot`.
 
 You can test GPIO with some examples [here](https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation-on-ubuntu), and test SPI with a quick program listed [here](https://groups.google.com/d/msg/beagleboard/ZoJFqmXraCw/glRDgFFgKGYJ).
