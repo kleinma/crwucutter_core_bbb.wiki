@@ -273,6 +273,7 @@ optargs=capemgr.enable_partno=BB-SPIDEV0
 
 Finally, reboot the Beagle Bone: `sudo reboot`.
 
+You can test GPIO with some examples [here](https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation-on-ubuntu), and test SPI with a quick program listed [here](https://groups.google.com/d/msg/beagleboard/ZoJFqmXraCw/glRDgFFgKGYJ).
 
 ###11. Start programming!###
 Try out [Project 0](Project0)! In this short tutorial you will learn about the basic functionality of ROS by creating **nodes** that **publish messages** to and **subscribe** to **messages** from **topics**. You will also learn how to use some of the built-in ROS tools to interact with these nodes and topics.
