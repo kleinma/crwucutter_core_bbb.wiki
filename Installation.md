@@ -245,7 +245,7 @@ hardstatus string '%{= kG}[ %{G}%H %{g}][%= %{= kw}%?%-Lw%?%{r}(%{W}%n*%f%t%?(%u
 
 Some [basic screen commands can be found here](http://aperiodic.net/screen/quick_reference) or with a dash of google. 
 
-###10c. Setup Beaglebone black GPIO (Optional)###
+###10c. Setup Beaglebone black GPIO, I2C, and SPI (Optional)###
 In order to use the low-level electrical capabilities of the BBB from a high-level language like python, you can use the [Adafruit Python GPIO](https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation-on-ubuntu) libraries. Easy installation steps can be found on the adafruit site, but to paraphrase: 
 
 ```
@@ -253,17 +253,26 @@ sudo ntpdate pool.ntp.org
 sudo apt-get update
 sudo apt-get install build-essential python-dev python-pip -y
 sudo pip install Adafruit_BBIO
-````
-That should install it, but it may not work. In such an event, you can thank the owner of [this github repo](https://github.com/cnobile2012/RobotControl/tree/master/contrib). Here are the steps modified for a user not named debian (replace <your username> with your username):
+```
+
+That should install it, but it may not work. In such an event, you can thank the owner of [this github repo](https://github.com/cnobile2012/RobotControl/tree/master/contrib). Here are the steps modified for a user not named debian (replace `ubuntu` with your username):
 
 0. `git clone https://github.com/cnobile2012/RobotControl.git`
 1. `cd RobotControl/contrib`
 2. `sudo cp 80-gpio.rules /etc/udev/rules.d/`
-3. `sed -i 's/debian/<your username>/' fix_udev_gpio.sh`
+3. `sed -i 's/debian/ubuntu/' fix_udev_gpio.sh`
 4. `sudo cp fix_udev_gpio.sh /bin/` # the .sh file should be executable!
 5. `sudo groupadd gpio` # Creates a group named `gpio`.
-6. `sudo adduser <your username> gpio` # Add yourself to the `gpio` group.
-7. `sudo reboot` # Reboot the Beagle Bone
+6. `sudo adduser ubuntu gpio` # Add yourself to the `gpio` group.
+
+To enable SPI, (and YMMV on this one so please add your experience) append this line to the `/boot/uEnv.txt` file:
+
+```
+optargs=capemgr.enable_partno=BB-SPIDEV0
+```
+
+Finally, reboot the Beagle Bone: `sudo reboot`.
+
 
 ###11. Start programming!###
 Try out [Project 0](Project0)! In this short tutorial you will learn about the basic functionality of ROS by creating **nodes** that **publish messages** to and **subscribe** to **messages** from **topics**. You will also learn how to use some of the built-in ROS tools to interact with these nodes and topics.
