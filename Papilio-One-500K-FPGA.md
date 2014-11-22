@@ -3,11 +3,11 @@ We have developed a packetized serial communication protocol to communicate betw
 ### Start Bytes
 The first two bytes are the start bytes. They are a way of saying, "Hey! This is the start of a message!" They will always look like this:
 
-[0b10101010] [0b10100000]
+Binary - [0b10101010] [0b10100000]
 
-[0d170] [0d160]
+Decimal - [0d170] [0d160]
 
-[0xAA] [0xA0]
+Hexadecimal - [0xAA] [0xA0]
 ### Length Byte
 The length byte will be an integer that represents the number of data bits, which we will talk about later. Since this is only one byte, or eight bits, the options are 0d0-0d255.
 ### Message ID Byte
