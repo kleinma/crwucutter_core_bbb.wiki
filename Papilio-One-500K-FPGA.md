@@ -25,7 +25,7 @@ The check sum is formed by applying a simple algorithm to the message to form a 
 
 There are many check sum algorithms. But, we have decided on the following: Sum all bytes modulo 256 (i.e. `0d255+0d1=0d0`) and bitwise AND them with `0b01111111`.
 ```
-`((Start1+Start2+Length+ID+Data) mod 0d256) & 0b01111111`
+((Start1+Start2+Length+ID+Data) mod 0d256) & 0b01111111
 ```
 
 ### End Byte
