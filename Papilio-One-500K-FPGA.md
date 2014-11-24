@@ -37,4 +37,17 @@ There are many check sum algorithms. But, we have decided on the following: Sum 
 We add one final byte because Charles said so. That byte will always be `0xOD`.
 
 ## Examples
-### ROS tells the FPGA to go 1m/s in reverse with an angular velocity of 0.5 radians/s.
+### ROS tells the FPGA to go 1m/s in reverse with an angular velocity of 0.5 radians/s
+***Start Bytes:***
+`0xAA 0xA0`, as always.
+
+***Length:***
+
+***Message ID:***
+
+***Data:***
+
+***Check Sum:***
+
+***End Byte:***
+`0x0D`, as always.
