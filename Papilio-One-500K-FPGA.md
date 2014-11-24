@@ -4,7 +4,7 @@ We have developed a packetized serial communication protocol to communicate betw
 ## A Quick Note on Number Representations
 Computers speak using ones and zeros. Thus, everything must be constructed using collections of ones and zeros. To represent the decimal (base 10) number 83 on a computer, we must use seven "bits" to store 101001, which is the same number in binary. Now, on a computer, we often group eight bits together and call that a byte. So, 83 in decimal would be represented by the byte 0101001.
 
-Sometimes it is convenient to represent a number using hexadecimal numbers (base 16). If we split an eight bit byte in half, then we have two four bit numbers. Four bits can take on the values 0 through 15 in decimal. This is 0-F in hexadecimal! In this way, we can represent one eight bit byte with two hexadecimal numbers.
+Sometimes it is convenient to represent a number using hexadecimal numbers (base 16). If we split an eight bit (one byte) number in half, then we have two four bit numbers. Four bits can take on the values 0 through 15 in decimal, which can be conveniently represented by a single character (`0`-`F`) in hexadecimal! In this way, we can represent a whole byte with two hexadecimal numbers.
 
 This can all get very confusing. `110` is a valid binary, decimal, and hexadecimal number. However, it is a different number in each of those bases! So, in order to distinguish which base we are using we prepend the number with one of the following prefix codes: `0b`, `0d`, and `0x` to mean binary, decimal, and hexadecimal respectively.
 
