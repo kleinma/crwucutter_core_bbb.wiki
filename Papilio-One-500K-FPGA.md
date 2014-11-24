@@ -20,7 +20,11 @@ The length byte will be an integer that represents the number of data bits, whic
 
 ### Message ID Byte
 The message ID will be a number between `0d0`-`0d255` that will represent a row in Table 1. This table tells us what the message is about, be it forward and angular velocity, or encoder counts. The table will also tell you how to interpret the data bytes that follow.
-***Insert Table 1***
+
+Message ID | Message Description | Number of Bytes | Byte Interpretation
+--- | --- | --- | ---
+0x00 | Error Code | 1 | Bit array with each bit representing a different error.
+0x01 | v and w | 4 | The first two and second two bytes combined form a 16 bit representation of the forward and angular velocities, respectively.
 
 ### Data Bytes
 There will be n data bytes where n is the value passed in the length byte. These values will each be `0d0`-`0d255` and Table 1 will help you interpret these values. Examples include anything from a simple bit array to eight bytes that when pieced together make up a 64 bit signed integer.
