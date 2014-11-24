@@ -1,14 +1,17 @@
 ## Communication with ROS
 We have developed a packetized serial communication protocol to communicate between the Papilio One 500K and ROS. A packetized serial message is a string of bytes (8 bits, ie. ones or zeros), each byte having a special meaning that is dependent on its order in the message. We'll go through each byte in a message and talk about what they mean.
 
+### Quick Note on Numbers
+Computers speak using ones and zeros. Thus, everything must be constructed using collections of ones and zeros. To represent the decimal (base 10) number 83 on a computer, we must use seven "bits" to store 101001, which is the same number in binary. Now, on a computer, we often group eight bits together and call that a byte. So, 83 in decimal would be represented by the binary byte 0101001.
+
+Sometimes it is convenient to represent a number using hexadecimal numbers (base 16). If we split an eight bit byte in half, then we have two four bit numbers. Four bits can take on the values 0 through 15 in decimal. This is 0-F in hexadecimal! In this way, we can represent one eight bit byte with two hexadecimal numbers.
+
+This can all get very confusing. `110` is a valid binary, decimal, and hexadecimal number. However, it is a different number in each of those bases! So, in order to distinguish which base we are using we prefix the number with one of the following codes: `0b`, `0d`, and `0x` to mean binary, decimal, and hexadecimal respectively.
+
+For example, if we want to define eight logic bits as 1,0,1,0,1,0,1,0, we can write `0b10101010`, `0d170`, or `0xAA`. Each representation has its advantages and disadvantages. Binary most closely represents what is happening on a digital logic level. However, it is cumbersome to write and read. Decimal is the system that is most commonly used outside digital logic and is the easiest to process in the brains of the uninitiated. However, it really doesn't make sense as a way to talk about bytes. 0-255? Seems pretty arbitrary, right? Finally, hexadecimal is a concise way to talk about computer bytes. However, at a glance `0xE3` doesn't have much physical relevance in many people's heads, whereas `0d227` does.
+
 ### Start Bytes
-The first two bytes are the start bytes. They are a way of saying, "Hey! This is the start of a message!" They will always look like this:
-
-Binary - `0b10101010 0b10100000`
-
-Decimal - `0d170 0d160`
-
-Hexadecimal - `0xAA 0xA0`
+The first two bytes are the start bytes. They are a way of saying, "Hey! This is the start of a message!" They have been arbitrarily assigned the values `0xAA 0xA0`.
 
 ### Length Byte
 The length byte will be an integer that represents the number of data bits, which we will talk about later. Since this is only one byte, or eight bits, the options are 0d0-0d255.
