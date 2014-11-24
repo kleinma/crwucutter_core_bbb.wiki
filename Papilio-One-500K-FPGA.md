@@ -1,7 +1,7 @@
 ## Communication with ROS
 We have developed a packetized serial communication protocol to communicate between the Papilio One 500K and ROS. A packetized serial message is a string of bytes (8 bits, ie. ones or zeros), each byte having a special meaning that is dependent on its order in the message. We'll go through each byte in a message and talk about what they mean.
 
-### Quick Note on Numbers
+### A Quick Note on Number Representations
 Computers speak using ones and zeros. Thus, everything must be constructed using collections of ones and zeros. To represent the decimal (base 10) number 83 on a computer, we must use seven "bits" to store 101001, which is the same number in binary. Now, on a computer, we often group eight bits together and call that a byte. So, 83 in decimal would be represented by the binary byte 0101001.
 
 Sometimes it is convenient to represent a number using hexadecimal numbers (base 16). If we split an eight bit byte in half, then we have two four bit numbers. Four bits can take on the values 0 through 15 in decimal. This is 0-F in hexadecimal! In this way, we can represent one eight bit byte with two hexadecimal numbers.
