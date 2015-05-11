@@ -160,12 +160,14 @@ apt-cache search ros-indigo
 
 ###5. Initialize rosdep###
 Before you can use ROS, you will need to install and initialize rosdep. rosdep enables you to easily install system dependencies for source you want to compile and is required to run some core components in ROS.
+
+**Note: Do not run** `rosdep update` **with sudo. It is not required and will result in permission errors later on**
 ```
 sudo apt-get install python-rosdep
 sudo rosdep init
 rosdep update
 ```
-Note: Do not run `rosdep update` with sudo. It is not required and will result in permission errors later on
+
 
 ###6. Environment setup###
 It's convenient if the ROS environment variables are automatically added to your bash session every time a new shell is launched:
