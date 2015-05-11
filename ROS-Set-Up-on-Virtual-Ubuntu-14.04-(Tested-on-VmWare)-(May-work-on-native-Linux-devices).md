@@ -1,14 +1,14 @@
-Ensure your device is connected to the internet:
+1. Ensure your device is connected to the internet:
     
-    ifconfig eth0
+        ifconfig eth0
 
-1. Local:
+2. Set System Local:
 
         sudo update-locale LANG=C LANGUAGE=C LC_ALL=C LC_MESSAGES=POSI
     
-    (Unsure if necessary for Desktop)
+    *(Unsure if necessary for Desktop)*
 
-2. sources.list:
+3. sources.list:
 
     + Beaglebone:
 
@@ -18,7 +18,7 @@ Ensure your device is connected to the internet:
 
             sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
 
-3. Keys:
+4. Keys:
 
     + Beaglebone:
 
@@ -28,11 +28,11 @@ Ensure your device is connected to the internet:
 
             wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
 
-4. Update existing packages:
+5. Update existing packages:
 
         sudo apt-get update
 
-5. Get ROS:
+6. Get ROS:
 
     + Beaglebone:
 
@@ -42,4 +42,4 @@ Ensure your device is connected to the internet:
 
             sudo apt-get install ros-indigo-desktop-full 
 
-        (There's no compatibility issues to worry about, no need for barebone setup)
+        *(There's no compatibility issues to worry about, no need for barebone setup)*
