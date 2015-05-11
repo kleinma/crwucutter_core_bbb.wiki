@@ -2,11 +2,11 @@
     
         ifconfig eth0
 
-2. Set System Local:
+2. Set System Local: *(Unsure if necessary for Desktop)*
 
         sudo update-locale LANG=C LANGUAGE=C LC_ALL=C LC_MESSAGES=POSI
     
-    *(Unsure if necessary for Desktop)*
+
 
 3. sources.list:
 
@@ -38,8 +38,8 @@
 
             sudo apt-get install ros-indigo-ros-base
 
-    + Desktop:
+    + Desktop: *(There's no compatibility issues to worry about, no need for barebone setup)*
 
             sudo apt-get install ros-indigo-desktop-full 
 
-        *(There's no compatibility issues to worry about, no need for barebone setup)*
+        
