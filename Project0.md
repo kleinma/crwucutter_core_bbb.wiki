@@ -127,7 +127,7 @@ std_msgs::Float64 input_float;
 input_float.data=0.0;
 ```
 
-Let's skip the `ros::Rate` command and jump into the while loop. The while loop is set to run continually until `ros::ok()` returns false, which indicates that ROS has halted. This will happen if you halt `roscore`, which we will discuss later. Inside the loop we increment our our `input_float.data` by a little bit and then publish our message.
+Let's skip the `ros::Rate` command and jump into the while loop. The while loop is set to run continually until `ros::ok()` returns false, which indicates that ROS has halted. This will happen if you halt `roscore`, which we will discuss later. Inside the loop we increment our `input_float.data` by a little bit and then publish our message.
 
 ```
 input_float.data = input_float.data+0.001;
