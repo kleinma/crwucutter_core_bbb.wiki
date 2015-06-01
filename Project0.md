@@ -253,9 +253,23 @@ ros::spin();
 
 This is essentially a while loop that repeats every second so that our program doesn't just end. While it is looping, it allows our callback function to be called whenever a message is published to `topic1`.
 
+Just as with the publisher node, we must amend the `CMakeLists.txt`. Make sure you are editing the file in the `minimal_nodes` package root directory (i.e. `~/ros_workspace/src/minimal_nodes/CMakeLists.txt`), not the one above it (i.e. `~/ros_workspace/src/CMakeLists.txt`). Add the following lines:
+
+```
+add_executable(minimal_subscriber src/minimal_subscriber.cpp)
+target_link_libraries(minimal_subscriber ${catkin_LIBRARIES})
+```
+
 ###Step 5. Run the Nodes!###
 
-Now it's time to see what these nodes actually do! The first thing we have to do every time we start publishing and subscribing to messages is run `roscore`. Just type it at the terminal and press enter. You can then open up a new terminal or press `Ctrl+Z` to make it run in the background.
+Every time code is changed, it must be built to create executable files. Go to the root directory of the catkin workspace by typing `cd ~/ros_workspace` and type `catkin_make`. If everything goes according to plan you shouldn't see any errors. In order to register these recently built packages with ROS, type
+
+```
+source ~/ros_workspace/devel/setup.bash
+```
+If you added this line to your `~/.bashrc` file, then this should happen every time a new bash shell (or terminal) is opened.
+
+Now it's time to see what these nodes actually do! The first thing we have to do every time we start publishing and subscribing to messages is run `roscore`. Just type it at the terminal and press enter. You can then open up a new terminal or press `Ctrl+Z` followed by `bg` to make it run in the background.
 
 ```
 roscore
@@ -267,14 +281,21 @@ Next, let's run our two nodes using the `rosrun <package> <node>` command.
 rosrun minimal_nodes minimal_publisher
 ```
 
-Open another terminal or send `minimal_publisher` to the background with `Ctrl+Z` and run `minimal_subscriber`.
+Open another terminal or send `minimal_publisher` to the background with `Ctrl+Z` followed by `bg` and run `minimal_subscriber`.
 
 ```
 rosrun minimal_nodes minimal_subscriber
 ```
 
-###Step 6. Create a Launch File###
+The output should look something like the following:
 
+```
+[ INFO] [1433193951.116144032]: received value is: 0.022000
+```
+
+If you see this, then your publisher and subscriber nodes worked! What exactly is happening? The publisher is adds 0.001 to a value, places that value into a Float64 message, and publishes that message to the topic `/topic1`. The subscriber subscribes to this topic and every time a message is published to it the callback function triggers and prints the ROS_INFO message to console.
+
+###Step 6. Create a Launch File###
 
 ```
 <launch> 
