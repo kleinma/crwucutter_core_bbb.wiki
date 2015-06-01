@@ -295,7 +295,22 @@ The output should look something like the following:
 
 If you see this, then your publisher and subscriber nodes worked! What exactly is happening? The publisher is adds 0.001 to a value, places that value into a Float64 message, and publishes that message to the topic `/topic1`. The subscriber subscribes to this topic and every time a message is published to it the callback function triggers and prints the ROS_INFO message to console.
 
+(If you sent processes to the background with `Ctl+Z` and `bg`, bring them back to the forground using `fg` and close them using `Ctl+C`. Type `jobs` to make sure you got everything.)
+
 ###Step 6. Create a Launch File###
+
+All that `roscore` and background/forground stuff was kind of annoying. If you plan on launching several nodes at the same time often, it makes sense to create a launch file.
+
+In the root directory of the `minimal_nodes` package create a new `launch` directory and `cd` into it.
+
+```
+cd ~/ros_workspace/src/minimal_nodes
+mkdir launch
+cd launch
+```
+
+Next create a file called `minimal_launcher.launch` using a text editor and copy and paste the following:
+
 
 ```
 <launch> 
@@ -304,4 +319,14 @@ If you see this, then your publisher and subscriber nodes worked! What exactly i
 </launch>
 ```
 
-Other guides to ROS are here and [here](http://www.cse.sc.edu/~jokane/agitr/agitr-letter.pdf).
+Save and close the file. Then type
+
+```
+roslaunch minimal_nodes minimal_launcher.launch
+```
+
+Everything that happened in the previous section should happen here, but with only a single command! Launch files are very powerful and can do much more than this. But, this shows how useful even a basic launch file can be.
+
+###7. What's next?###
+
+If you want more (and I hope you do!), [here](http://www.cse.sc.edu/~jokane/agitr/agitr-letter.pdf) is a very thorough guide to ROS.
