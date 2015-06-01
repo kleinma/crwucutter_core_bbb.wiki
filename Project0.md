@@ -103,7 +103,7 @@ while(ros::ok()) // do work here in infinite loop (desired for this example), bu
 
 Now let's take a look at what this code actually does. The first two lines are ROS specific. `ros/ros.h` gives us the ability to create nodes, create topics, and publish messages to or subscribe to messages on those topics. It also gives us some time related functions.
 
-The next is `std_msgs/Float64.h`, which is are first experience with a message. Messages differ slightly from plain old variables. Messages are very specific types of objects. The one here is just a simple floating point 64 bit number. However, messages can get more complicated and represent things like the robot's state or the data from a LIDAR scan. The nice thing about creating standard messages is that if we decide what a LIDAR scan message should look like, then any program that uses LIDAR data can read from any LIDAR as long as it uses the standard message type.
+The next is `std_msgs/Float64.h`, which is our first experience with a message. Messages differ slightly from plain old variables. Messages are very specific types of objects. The one here is just a simple floating point 64 bit number. However, messages can get more complicated and represent things like the robot's state or the data from a LIDAR scan. The nice thing about creating standard messages is that if we decide what a LIDAR scan message should look like, then any program that uses LIDAR data can read from any LIDAR as long as it uses the standard message type.
 
 ```
 #include <ros/ros.h>
