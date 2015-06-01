@@ -1,6 +1,8 @@
-#Installation of Ubuntu 14.04 and ROS Indigo on a BeagleBone Black#
+#Installation of Ubuntu Trusty Tahr (14.04) and ROS Indigo Igloo on a BeagleBone Black#
 
-##Install Ubuntu onto an SD Card##
+##Install Ubuntu on an SD Card##
+
+###Download and Copy to SD Card###
 
 1. Begin by downloading an [armhf port of Ubuntu Trusty (14.04)](https://rcn-ee.net/deb/microsd/trusty/bone-ubuntu-14.04-console-armhf-2014-08-13-2gb.img.xz).
 
@@ -10,7 +12,7 @@
 
 4. Remove the micro SD card from your computer.
 
-##Boot into Ubuntu on the BeagleBone Black##
+###Boot into Ubuntu on the BeagleBone Black###
 
 1. After you've written the Ubuntu image to a micro SD card as described above, insert the micro SD card into the powered-off BeagleBone Black. Connect a mouse, keyboard, display, and Ethernet as needed.
 
@@ -22,7 +24,7 @@
 
 4. You should now have Ubuntu terminal. Remember that any time you want to boot from micro SD you may have to hold down the 'boot' button. If you don't the BBB may just boot from whatever is on the eMMC.
 
-##Expand the Partition on the MicroSD Card##
+###Expand the Partition on the MicroSD Card###
 
 The linux parition on that you just installed on the microSD card will not fill up all the space. Therefore, you might run into some problems as you install other programs. In order to minimize the chances of this happening, we will expand the partition to fill more of the card.
 
@@ -97,9 +99,9 @@ sudo resize2fs /dev/mmcblk0p2
 
 This will take about a minute to complete. Entering `df` again will show a change in percentage of use for the file system. The file system of your OS on your micro SD card should now be expanded to use your card to it's full potential. You should now have room to install desktops such as ubuntu-desktop, xubuntu-desktop or Gnome-desktop.
 
-##Flashing Ubuntu to the eMMC (Optional)##
+##Install Ubuntu on the Onboard eMMC##
 
-This process is an alternative to the previous two. With these instructions, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black. At that point, the micro SD card is no longer needed.
+This process is an alternative to the previous instructions. With these instructions, instead of booting from the micro SD card, the image will be written to the local eMMC storage on the BeagleBone Black. At that point, the micro SD card is no longer needed.
 
 1. Follow the instructions above, except download the version of [Ubuntu with the eMMC flasher](https://rcn-ee.net/deb/flasher/trusty/BBB-eMMC-flasher-ubuntu-14.04-console-armhf-2014-08-13-2gb.img.xz). The difference between this file and the previous image is that this comes with scripts that will flash the eMMC and perform some basic setup. Otherwise, they are the same.
 
