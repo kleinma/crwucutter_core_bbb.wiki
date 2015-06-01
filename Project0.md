@@ -110,7 +110,7 @@ The next is `std_msgs/Float64.h`, which is our first experience with a message. 
 #include <std_msgs/Float64.h>
 ```
 
-The first three lines of code inside the `main` function set up the node and a topic. `ros::init` initializes the node and gives it a name. We choose `minimal_publisher`. However, `minimal_publisher` or anything else would have worked. Just make sure you don't have two nodes with the same name! This is a quick way to get strange errors when running lots of nodes at once.
+The first three lines of code inside the `main` function set up the node and a topic. `ros::init` initializes the node and gives it a name. We choose `minimal_publisher1`. However, `minimal_publisher` or anything else would have worked. Just make sure you don't have two nodes with the same name! This is a quick way to get strange errors when running lots of nodes at once.
 
 Next, `ros::NodeHandle` create a NodeHandle object. And then we use that in the third line to create a publisher that publishes `Float64`s on `topic1`. The `1` at the end of that line indicates that number of messages that are stored in a buffer. In robotics, we often only care about the last known information. So, we will often just stick a 1 in this spot.
 
