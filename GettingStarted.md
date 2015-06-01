@@ -1,12 +1,12 @@
 # Welcome
 
-Welcome to the team. There are probably a bunch of questions you have, but hopefully this wiki will answer most of them. If you ever get confused or lost and the wiki doesn't help feel free to contact another member on the team listed on the [Team Member's Page](Team).
+Welcome to the team. There are probably a bunch of questions you have, but hopefully this wiki will answer some of them. If you ever get confused or lost and the wiki doesn't help, feel free to contact another member on the team listed on the [Team Member's Page](Team).
 
 # Installation
 
-To do any development you must have a BeagleBone Black running Ubuntu 14.04 (version may change). If you are using a lab BealgleBone Black, you should create your own installation on a microSD card. Contact the [beaglebone Slack channel](https://cwrucutter.slack.com/messages/beaglebone/) and we will get you one. Some development can be done using a personal computer outside of the lab. For this you must set up your own environment.
+To do any development you must have a personal computer or BeagleBone Black running Ubuntu 14.04 (version may change). If you are using a lab BealgleBone Black, you should create your own installation on a microSD card. Contact the [beaglebone Slack channel](https://cwrucutter.slack.com/messages/beaglebone/) and we will get you one.
 
-See the [Installation page](Installation) to see how you can set up a BeagleBone Black for work with the team code and tools.
+See the [Installation page](Installation) to see how you can set up your personal computer or BeagleBone Black for work with the team code and tools.
 
 # Git
 
@@ -24,7 +24,7 @@ If you just want to start writing some C++ make sure you checkout the [style gui
 
 # Python
 
-There are also some files written in Python. You can learn python by following the [official python tutorials](http://docs.python.org/2/tutorial/).
+There are also some files written in Python, mostly our custom ROS device drivers. You can learn python by following the [official python tutorials](http://docs.python.org/2/tutorial/).
 
 # ROS
 
