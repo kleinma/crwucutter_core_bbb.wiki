@@ -24,7 +24,7 @@ If you've never used C\+\+ before you should learn it. The majority of our code 
 
 Additionally the lab contains books which you may find useful. We should also establish our team C\+\+ gurus for further help. Let us know if you think this might be you!
 
-There's also a [playlist of YouTube videos] (https://www.youtube.com/playlist?list=PLAE85DE8440AA6B83) that are pretty useful
+There's also a [playlist] of YouTube videos (https://www.youtube.com/playlist?list=PLAE85DE8440AA6B83) that are pretty useful
 
 If you just want to start writing some C++ make sure you checkout the [style guide](code_style), [best practices](BestPractices), and [common errors](CommonErrors) pages.
 
