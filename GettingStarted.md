@@ -8,7 +8,7 @@ To do any development you must have a personal computer or BeagleBone Black runn
 
 If you are using a personal computer, you have three options. The first is to install virtual machine software, such as VMWare Player (available at the [Software Center](https://softwarecenter.case.edu/) or from [VMWare](vmware.com)). This is the least intrusive on your system, but offers the least benefits in terms of performance. The second is to dual boot your current OS and Linux. The third is to format your hard drive and install a fresh copy of Linux.
 
-If you are using a lab BealgleBone Black, you should create your own installation on a microSD card. Contact the [beaglebone Slack channel](https://cwrucutter.slack.com/messages/beaglebone/) and we will get you one. Alternatively, each BeagleBone Black has 4GB of onboard eMMC, which is preferable if we have enough boards for everyone that needs one.
+If you are using a lab BeagleBone Black, you should create your own installation on a microSD card. Contact the [beaglebone Slack channel](https://cwrucutter.slack.com/messages/beaglebone/) and we will get you one. Alternatively, each BeagleBone Black has 4GB of onboard eMMC, which is preferable if we have enough boards for everyone that needs one.
 
 See the [Installation page](Installation) to see how you can set up your personal computer or BeagleBone Black for work with the team code and tools.
 
@@ -37,3 +37,9 @@ There are also some files written in Python, mostly our custom ROS device driver
 Our entire system is built using the Robot Operating System (ROS) libraries. For the most part you should focus on the C++ information, but some ROS nodes are also written in Python.
 
 You can start learning ROS via the [roswiki beginner tutorials](http://wiki.ros.org/ROS/StartGuide).
+
+# IDEs (In Progress)
+
+Apart from editing code with your favorite text editor, IDE's have some useful features such as auto-complete, indexing, static code analysis and debugging. ROS recommends Eclipse. Do not use apt-get install eclipse, instead download the tar.gz from the eclipse website. Here's a [helpful tutorial](http://ubuntuhandbook.org/index.php/2014/06/install-latest-eclipse-ubuntu-14-04) on that, assuming you're running Ubuntu 14.04.
+
+JetBrains released CLion last year, which you can use for upto a year with a student license, 30 days without. ROS does not mention CLion, but if you're feeling ambitious, feel free to download it and try it out. 
