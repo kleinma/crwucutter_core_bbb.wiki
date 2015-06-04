@@ -40,6 +40,6 @@ You can start learning ROS via the [roswiki beginner tutorials](http://wiki.ros.
 
 # IDEs (In Progress)
 
-Apart from editing code with your favorite text editor, IDE's have some useful features such as auto-complete, indexing, static code analysis and debugging. ROS recommends Eclipse. Do not use 'sudo apt-get install eclipse`, instead download the tar.gz from the eclipse website. Here's a [helpful tutorial](http://ubuntuhandbook.org/index.php/2014/06/install-latest-eclipse-ubuntu-14-04) on that, assuming you're running Ubuntu 14.04.
+Apart from editing code with your favorite text editor, IDE's have some useful features such as auto-complete, indexing, static code analysis and debugging. ROS recommends Eclipse. Do not use `sudo apt-get install eclipse`, instead download the tar.gz from the eclipse website. Here's a [helpful tutorial](http://ubuntuhandbook.org/index.php/2014/06/install-latest-eclipse-ubuntu-14-04) on that, assuming you're running Ubuntu 14.04.
 
 JetBrains released CLion last year, which you can use for upto a year with a student license, 30 days without. ROS does not mention CLion, but if you're feeling ambitious, feel free to download it and try it out. 
